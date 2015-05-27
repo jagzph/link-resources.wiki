@@ -67,6 +67,7 @@ Welcome to the link-resources wiki!
 * '''[https://www.kolab.org Kolab]''' - Another groupware suite.
 * '''[https://www.sogo.nu/ SOGo]''' - Collaborative software server with a focus on simplicity and scalability.
 * '''[https://www.zimbra.com/community/ Zimbra]''' - Collaborative software suite, that includes an email server and web client.
+* '''[http://community.exoplatform.com/ eXo Platform]''' - The Open Source Enterprise Social Platform
 
 == Configuration Management Database ==
 ===Configuration management database (CMDB) software.===
